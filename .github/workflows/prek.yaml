@@ -120,7 +120,7 @@ jobs:
           echo ""
 
           if ! ~/.local/bin/prek run --from-ref ${{ env.from_ref }} --to-ref ${{ env.to_ref }} --show-diff-on-failure; then
-            echo "::error:: If you don't have prek installed, please see https://code.bbraun.io/dp-gravityplus/guidelines-docs/tree/main/tools/prek for instructions."
+            echo "::error:: If you don't have prek installed, please see https://github.com/IRNAS/irnas-guidelines-docs/tree/main/tools/pre-commit for instructions."
             echo "::error:: It looks like the code was committed without passing all prek checks. Check the 'Run prek' step above for more information."
             exit 1
           fi
